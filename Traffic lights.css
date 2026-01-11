@@ -1,0 +1,44 @@
+* {
+  padding:0px;
+  margin:0px;
+}
+#l1{
+  height:100px;
+  width: 100px;
+  border-radius: 50px ;
+  background-color: red;
+  margin-left: 2px;
+}
+#l2{
+  height:100px;
+  width: 100px;
+  border-radius: 50px ;
+  background-color: yellow;
+  margin-top: 20px;
+  margin-left: 2px;
+}
+#l3{
+  height:100px;
+  width: 100px;
+  border-radius: 50px ;
+  background-color: green;
+  margin-top: 20px;
+  margin-left: 2px;
+}
+#tr{
+  height:350px;
+  width:20px;
+} 
+#s1{
+  margin-top:0px;
+  background-color: black;
+  width: 20px;
+  margin-left:742px;
+}
+section {
+  width:105px;
+  margin-left: 700px;
+  background-color: black;
+  padding: 20px;
+  margin-top:30px;
+}
